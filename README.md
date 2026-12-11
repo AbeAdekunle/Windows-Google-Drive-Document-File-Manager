@@ -1,5 +1,3 @@
-# Windows-Google-Drive-Document-File-Manager
-
 # Windows ↔ Google Drive Document File Manager
 
 **Version:** 3.0  
